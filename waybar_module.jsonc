@@ -1,0 +1,11 @@
+{
+  "custom/moodyrain": {
+    "format": "{text}",
+    "return-type": "json",
+    "exec": "PATH_TO_SCRIPTS/moodyrain_status.sh",
+    "interval": 2,
+    "on-click": "PATH_TO_SCRIPTS/moodyrain_toggle.sh",
+    "exec-on-event": true,
+    "tooltip": true,
+  },
+}
